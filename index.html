@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabrina Schulz | Independent Research</title>
+<style>
+:root {
+  --forest: #192c27;
+  --ivory: #f5f2e9;
+  --gold: #bca87c;
+  --sage: #536653;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--forest);
+  font: 16px/1.8 system-ui, sans-serif;
+}
+header, footer {
+  background: var(--forest);
+  color: var(--ivory);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 24px 6%;
+  border-bottom: 1px solid #536653;
+}
+nav a {
+  color: var(--ivory);
+  text-decoration: none;
+  margin-right: 14px;
+  font-size: 13px;
+}
+.brand {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+.hero {
+  max-width: 1100px;
+  margin: auto;
+  padding: 85px 6%;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.hero-content { flex: 1; }
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--sage);
+}
+header .eyebrow { color: var(--gold); }
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  line-height: 1.2;
+}
+h1 {
+  font-size: clamp(44px, 8vw, 82px);
+  margin: 18px 0;
+}
+h2 {
+  font-size: clamp(30px, 5vw, 44px);
+  margin: 15px 0 25px;
+}
+h3 { font-size: 25px; margin: 0; }
+.subtitle { color: #d3d9ce; }
+.motto {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: var(--gold);
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+.links a {
+  border: 1px solid var(--gold);
+  padding: 10px 22px;
+  text-decoration: none;
+  color: var(--ivory);
+}
+.links a:hover {
+  background: var(--gold);
+  color: var(--forest);
+}
+.portrait {
+  width: 180px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+}
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 15px 6%;
+}
+section {
+  padding: 45px 0;
+  border-bottom: 1px solid #d6d0c0;
+}
+.project {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  padding: 25px 0;
+  border-top: 1px solid #d6d0c0;
+}
+.number {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  color: var(--sage);
+}
+.status {
+  color: var(--sage);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.project p { margin: 8px 0; }
+a { color: inherit; }
+footer {
+  padding: 30px 6%;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+@media (max-width: 600px) {
+  .hero {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding: 45px 6%;
+  }
+  .portrait { width: 115px; }
+  .project {
+    grid-template-columns: 45px 1fr;
+    gap: 12px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+  <span class="brand">SS / RESEARCH</span>
+  <div>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#contact">Connect</a>
+  </div>
+</nav>
+
+<div class="hero">
+<div class="hero-content">
+  <div class="eyebrow">
+    Independent Scientific Research
+  </div>
+  <h1>Sabrina Schulz</h1>
+  <p class="subtitle">
+    Life Sciences · Molecular Biology · Bioinformatics
+  </p>
+  <p class="motto">
+    Driven by curiosity. Guided by evidence.
+  </p>
+  <div class="links">
+    <a href="https://orcid.org/0009-0005-4545-5011">
+      ORCID
+    </a>
+    <a href="https://github.com/SabrinaSchulz-Research">
+      GitHub
+    </a>
+  </div>
+</div>
+<img class="portrait"
+src="https://github.com/SabrinaSchulz-Research.png"
+alt="Sabrina Schulz">
+</div>
+</header>
+
+<main>
+
+<section id="about">
+<div class="eyebrow">01 / Research Profile</div>
+<h2>Exploring the complexity of life.</h2>
+<p>
+I pursue independent research in the life sciences,
+with particular interests in molecular biology,
+genomics, bioinformatics and the methodological
+foundations of biological data analysis.
+</p>
+<p>
+My work emphasizes scientific integrity,
+reproducibility, transparent documentation
+and critical evaluation of evidence.
+</p>
+</section>
+
+<section id="research">
+<div class="eyebrow">02 / Selected Research</div>
+<h2>Research Portfolio</h2>
+
+<article class="project">
+<div class="number">A03</div>
+<div>
+<h3>Microarray Probe Specificity</h3>
+<div class="status">Ongoing Investigation</div>
+<p>
+Methodological investigation of probe annotation,
+sequence specificity and reproducible gene
+expression analysis.
+</p>
+</div>
+</article>
+
+<article class="project">
+<div class="number">A07</div>
+<div>
+<h3>Therapeutic Resistance</h3>
+<div class="status">Exploratory Research</div>
+<p>
+Exploration of therapeutic resistance
+and drug repurposing.
+</p>
+</div>
+</article>
+
+<article class="project">
+<div class="number">GEO</div>
+<div>
+<h3>Geomicrobiology</h3>
+<div class="status">Exploratory Research</div>
+<p>
+Investigation of mineral-microbe interactions
+and weathered sulfide-bearing mine waste.
+</p>
+</div>
+</article>
+
+<p>
+Unpublished research materials are retained
+privately pending verification and review.
+</p>
+</section>
+
+<section>
+<div class="eyebrow">03 / Scientific Methodology</div>
+<h2>Research Principles</h2>
+<ul>
+<li>Systematic scientific literature analysis</li>
+<li>Public biological dataset analysis</li>
+<li>Reproducible analytical workflows</li>
+<li>Methodological validation</li>
+<li>Hypothesis-driven investigation</li>
+<li>Transparent reporting of limitations</li>
+</ul>
+</section>
+
+<section id="contact">
+<div class="eyebrow">04 / Scientific Identity</div>
+<h2>Scientific Exchange</h2>
+<p>
+Open to interdisciplinary scientific exchange,
+methodological discussions and research collaboration.
+</p>
+<p>
+<strong>ORCID:</strong>
+<a href="https://orcid.org/0009-0005-4545-5011">
+0009-0005-4545-5011
+</a>
+</p>
+<p>
+<strong>GitHub:</strong>
+<a href="https://github.com/SabrinaSchulz-Research">
+Research Portfolio
+</a>
+</p>
+<p>Independent Research · Germany</p>
+</section>
+
+</main>
+
+<footer>
+© 2026 Sabrina Schulz<br>
+Driven by curiosity. Guided by evidence.
+</footer>
+
+</body>
+</html>
